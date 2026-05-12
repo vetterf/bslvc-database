@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this database, please cite it using the metadata below."
+type: dataset
+title: "The Bamberg Survey of Language Variation and Change (BSLVC)"
+abstract: >
+  A survey-based database of English language varieties covering native (ENL),
+  second-language (ESL), and foreign-language (EFL) contexts across multiple
+  countries, as well as AI-generated comparison data. The database documents
+  lexical and grammatical variation across varieties of English.
+authors:
+  - family-names: Krug
+    given-names: Manfred
+    orcid: "https://orcid.org/0000-0002-9508-8468" 
+  - family-names: Vetter
+    given-names: Fabian
+    orcid: "https://orcid.org/0000-0002-3654-5489" 
+license: CC-BY-4.0
+repository-code: "https://github.com/vetterf/bslvc-database" 
+url: "https://www.uni-bamberg.de/en/eng-ling/research/"                      
+version: "20260512"  #
+date-released: "2026-05-12" 
+# doi: "10.5281/zenodo.XXXXXXX"                    # TODO: add after first Zenodo release
+keywords:
+  - linguistics
+  - corpus linguistics
+  - language variation
+  - World Englishes
+  - English as a Foreign Language
+  - English as a Second Language
+  - survey data

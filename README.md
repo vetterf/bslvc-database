@@ -32,6 +32,7 @@ Key figures (current release):
 | Grammar items – spoken | 138 |
 | Grammar items – written | 207 |
 
+More information can be found in `BSLVC_overview.txt`. 
 ---
 
 ## Links
@@ -108,7 +109,7 @@ If you use this database in your research, please cite it as follows.
 
 ### APA
 
-> Krug, Manfred, & Vetter, Fabian (2026). *Bamberg Survey of Language Variation and Change* (Version *20260512*) [Data set].
+> Krug, Manfred, & Fabian Vetter. 2026. *The Bamberg Survey of Language Variation and Change*. Zenodo.
 
 ### BibTeX
 
@@ -118,7 +119,7 @@ If you use this database in your research, please cite it as follows.
   title     = {{The Bamberg Survey of Language Variation and Change}},
   year      = {2026},
   publisher = {Zenodo},
-  version   = {20260512},
+  version   = {1.0},
 }
 ```
 
@@ -137,14 +138,10 @@ You are free to share and adapt the data for any purpose, provided you give appr
 - **Manfred Krug** – University of Bamberg | https://www.uni-bamberg.de/en/eng-ling/staff/krug/ | https://orcid.org/0000-0002-9508-8468
 - **Fabian Vetter** – University of Bamberg | https://www.uni-bamberg.de/en/eng-ling/staff/fabian-vetter/ | https://orcid.org/0000-0002-3654-5489
 
-## Contributors
-
-A list of contributors can be found on the project website soon.
-
 ## Funding institutions & grants
 
 - University of Bamberg
 - Bavarian Ministry of Science and the Arts
-- Spanish Ministry of Education and Science & European Regional Development Fund (ERDF), Grant: HUM2007 -60706/FILO
-- Deutsche Forschungsgemeinschaft, Grant: 548274092
+- Spanish Ministry of Education and Science & European Regional Development Fund (ERDF), grant: HUM2007 -60706/FILO
+- Deutsche Forschungsgemeinschaft, grant: 548274092
 

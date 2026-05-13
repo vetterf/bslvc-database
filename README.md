@@ -35,6 +35,7 @@ Key figures (current release):
 | Grammar items – written | 207 |
 
 More information can be found in `BSLVC_overview.txt`. 
+
 ---
 
 ## Links
@@ -42,7 +43,7 @@ More information can be found in `BSLVC_overview.txt`.
 - **Project Website**: [https://www.uni-bamberg.de/en/eng-ling/forschung/the-bslvc-project-dfg-funded/](https://www.uni-bamberg.de/en/eng-ling/forschung/the-bslvc-project-dfg-funded/)
 - **Interactive dashboard**: [https://bslvc.uni-bamberg.de/](https://bslvc.uni-bamberg.de/)
 - **Data pipeline repository** (xlsx → SQLite): [https://github.com/vetterf/bslvc-data-pipeline](https://github.com/vetterf/bslvc-data-pipeline)
-- **Additional resources repository** [https://github.com/vetterf/bslvc-resources](https://github.com/vetterf/bslvc-resources): 
+- **Additional resources repository** [https://github.com/vetterf/bslvc-resources](https://github.com/vetterf/bslvc-resources)
 
 ---
 

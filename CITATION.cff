@@ -17,8 +17,8 @@ authors:
 license: CC-BY-4.0
 repository-code: "https://github.com/vetterf/bslvc-database" 
 url: "https://www.uni-bamberg.de/en/eng-ling/research/"                      
-version: "20260512"  #
-date-released: "2026-05-12" 
+version: "20260616"  #
+date-released: "2026-06-16" 
 # doi: "10.5281/zenodo.XXXXXXX"                    # TODO: add after first Zenodo release
 keywords:
   - linguistics

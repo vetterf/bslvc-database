@@ -28,8 +28,8 @@ Key figures (current release):
 
 | Dimension | Count |
 |---|---|
-| Participants | 6,559 |
-| Varieties | 85 |
+| Participants | 6,595 |
+| Varieties | 88 |
 | Lexical items | 68 |
 | Grammar items – spoken | 138 |
 | Grammar items – written | 207 |
@@ -120,7 +120,7 @@ If you use this database in your research, please cite it as follows.
   title     = {{The Bamberg Survey of Language Variation and Change}},
   year      = {2026},
   publisher = {Zenodo},
-  version   = {1.0},
+  version   = {1.2},
   doi       = {10.5281/zenodo.20157295}
 }
 ```

@@ -1,21 +1,21 @@
 ══════════════════════════════════════════════════════════════════════
 BSLVC  –  DATABASE OVERVIEW
 ══════════════════════════════════════════════════════════════════════
-Generated  : 2026-05-12 13:22:51
+Generated  : 2026-06-17 08:54:45
 Database   : BSLVC_sqlite.db
 
 DATABASE VERSION
 ──────────────────────────────────────────────────────────────────────
-  Version            : 20260512
-  Created            : 2026-05-12 10:13:56
-  Notes              : Database created with 39 data files
+  Version            : 20260616
+  Created            : 2026-06-16 07:44:25
+  Notes              : Database updated with 1 data files
 
 PARTICIPANTS
 ──────────────────────────────────────────────────────────────────────
-  Total participants : 6,559
-  With lexical data  : 5,889
-  With grammar data  : 1,745
-  Main varieties     : 85
+  Total participants : 6,595
+  With lexical data  : 5,924
+  With grammar data  : 1,781
+  Main varieties     : 88
   Data timespan      : 2008–2026
 
 SURVEY ITEMS
@@ -27,14 +27,13 @@ VARIETY BREAKDOWN
 ──────────────────────────────────────────────────────────────────────
 
   ENL – English as Native Language
-  Total: 3,515   |   Lexical: 3,340   |   Grammar: 673   |   Varieties: 15
+  Total: 1,702   |   Lexical: 1,646   |   Grammar: 256   |   Varieties: 14
   ····································································
   Variety                              Total  Lexical  Grammar
   ····································································
-  Malta                                1,814    1,695      418
   Scotland                               388      367       61
   Wales                                  337      325        1
-  England                                257      253       62
+  England                                258      254       63
   Jersey                                 239      234        1
   US                                     207      201       55
   Ireland                                128      126       61
@@ -48,10 +47,12 @@ VARIETY BREAKDOWN
   Isle of Man                              1        1        1
 
   ESL – English as Second Language
-  Total: 573   |   Lexical: 516   |   Grammar: 277   |   Varieties: 13
+  Total: 2,975   |   Lexical: 2,746   |   Grammar: 859   |   Varieties: 15
   ····································································
   Variety                              Total  Lexical  Grammar
   ····································································
+  Malta                                1,814    1,695      418
+  Puerto Rico                            588      535      164
   Gibraltar                              316      276      104
   India                                  229      215      160
   South Africa                             6        6        3
@@ -67,21 +68,21 @@ VARIETY BREAKDOWN
   Uganda                                   1        0        0
 
   EFL – English as Foreign Language
-  Total: 2,013   |   Lexical: 1,896   |   Grammar: 468   |   Varieties: 51
+  Total: 1,459   |   Lexical: 1,394   |   Grammar: 338   |   Varieties: 53
   ····································································
   Variety                              Total  Lexical  Grammar
   ····································································
-  Puerto Rico                            588      535      164
   Germany                                509      500       86
-  Sweden                                 326      308       59
+  Sweden                                 327      309       60
   Slovenia                               295      271       61
   Denmark                                 76       73        0
   Spain (Balearic Islands)                52       50       51
+  Austria                                 29       28       29
   China                                   24       24        3
-  Italy                                   18       18        2
+  Italy                                   19       19        3
   Serbia                                  11       10        2
   Spain                                   10        9        4
-  France                                   8        8        4
+  France                                   9        9        5
   Romania                                  8        8        2
   Russia                                   7        7        0
   Brazil                                   6        5        3
@@ -106,6 +107,9 @@ VARIETY BREAKDOWN
   Switzerland                              2        2        0
   Turkey                                   2        2        1
   Albania                                  1        1        1
+  Argentina                                1        1        1
+  Azerbaijan                               1        1        1
+  Bosnia-Herzegovina                       1        1        1
   Chile                                    1        1        0
   Croatia                                  1        1        1
   Estonia                                  1        1        0
@@ -115,7 +119,6 @@ VARIETY BREAKDOWN
   Kuwait                                   1        1        0
   Mexico                                   1        0        0
   Norway                                   1        1        1
-  Seweden                                  1        1        1
   Thailand                                 1        1        0
   Tunisia                                  1        1        0
   UAE                                      1        1        0
@@ -153,11 +156,17 @@ VARIETY BREAKDOWN
   UNCLEAR                                143      136       13
 
   Unclassified
-  Total: 2   |   Lexical: 1   |   Grammar: 1   |   Varieties: 1
+  Total: 1   |   Lexical: 0   |   Grammar: 0   |   Varieties: 0
   ····································································
   Variety                              Total  Lexical  Grammar
   ····································································
   (unknown)                                1        0        0
-  Hungarian                                1        1        1
+
+   EFL
+  Total: 2   |   Lexical: 2   |   Grammar: 2   |   Varieties: 1
+  ····································································
+  Variety                              Total  Lexical  Grammar
+  ····································································
+  Hungary                                  2        2        2
 
 ══════════════════════════════════════════════════════════════════════

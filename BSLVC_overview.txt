@@ -1,21 +1,21 @@
 ══════════════════════════════════════════════════════════════════════
 BSLVC  –  DATABASE OVERVIEW
 ══════════════════════════════════════════════════════════════════════
-Generated  : 2026-06-17 08:54:45
+Generated  : 2026-06-29 14:39:06
 Database   : BSLVC_sqlite.db
 
 DATABASE VERSION
 ──────────────────────────────────────────────────────────────────────
-  Version            : 20260616
-  Created            : 2026-06-16 07:44:25
-  Notes              : Database updated with 1 data files
+  Version            : 20260629
+  Created            : 2026-06-29 09:24:36
+  Notes              : Database updated with 2 data files
 
 PARTICIPANTS
 ──────────────────────────────────────────────────────────────────────
-  Total participants : 6,595
-  With lexical data  : 5,924
-  With grammar data  : 1,781
-  Main varieties     : 88
+  Total participants : 6,631
+  With lexical data  : 5,960
+  With grammar data  : 1,817
+  Main varieties     : 89
   Data timespan      : 2008–2026
 
 SURVEY ITEMS
@@ -68,23 +68,23 @@ VARIETY BREAKDOWN
   Uganda                                   1        0        0
 
   EFL – English as Foreign Language
-  Total: 1,459   |   Lexical: 1,394   |   Grammar: 338   |   Varieties: 53
+  Total: 1,496   |   Lexical: 1,431   |   Grammar: 375   |   Varieties: 54
   ····································································
   Variety                              Total  Lexical  Grammar
   ····································································
-  Germany                                509      500       86
+  Germany                                521      512       98
   Sweden                                 327      309       60
   Slovenia                               295      271       61
   Denmark                                 76       73        0
   Spain (Balearic Islands)                52       50       51
-  Austria                                 29       28       29
+  Austria                                 47       46       47
   China                                   24       24        3
   Italy                                   19       19        3
   Serbia                                  11       10        2
-  Spain                                   10        9        4
-  France                                   9        9        5
+  Spain                                   11       10        5
+  France                                  10       10        6
   Romania                                  8        8        2
-  Russia                                   7        7        0
+  Russia                                   8        8        1
   Brazil                                   6        5        3
   Bulgaria                                 5        5        0
   Poland                                   5        4        3
@@ -95,21 +95,22 @@ VARIETY BREAKDOWN
   Colombia                                 3        2        1
   Dominican Republic                       3        3        3
   North Macedonia                          3        3        0
+  Albania                                  2        2        2
   Bosnia and Herzegovina                   2        2        1
+  Bosnia-Herzegovina                       2        2        2
   Congo                                    2        2        2
   Cuba                                     2        2        1
   Czech Republic                           2        2        2
   Czechia                                  2        2        0
   Greece                                   2        2        2
+  Hungary                                  2        2        2
   Libya                                    2        2        0
   Netherlands                              2        2        0
   South Korea                              2        2        0
   Switzerland                              2        2        0
   Turkey                                   2        2        1
-  Albania                                  1        1        1
   Argentina                                1        1        1
   Azerbaijan                               1        1        1
-  Bosnia-Herzegovina                       1        1        1
   Chile                                    1        1        0
   Croatia                                  1        1        1
   Estonia                                  1        1        0
@@ -156,17 +157,11 @@ VARIETY BREAKDOWN
   UNCLEAR                                143      136       13
 
   Unclassified
-  Total: 1   |   Lexical: 0   |   Grammar: 0   |   Varieties: 0
+  Total: 2   |   Lexical: 1   |   Grammar: 1   |   Varieties: 1
   ····································································
   Variety                              Total  Lexical  Grammar
   ····································································
   (unknown)                                1        0        0
-
-   EFL
-  Total: 2   |   Lexical: 2   |   Grammar: 2   |   Varieties: 1
-  ····································································
-  Variety                              Total  Lexical  Grammar
-  ····································································
-  Hungary                                  2        2        2
+  Moldova                                  1        1        1
 
 ══════════════════════════════════════════════════════════════════════

@@ -28,8 +28,8 @@ Key figures (current release):
 
 | Dimension | Count |
 |---|---|
-| Participants | 6,631 |
-| Varieties | 89 |
+| Participants | 6,817 |
+| Varieties | 93 |
 | Lexical items | 68 |
 | Grammar items – spoken | 138 |
 | Grammar items – written | 207 |
@@ -110,7 +110,7 @@ More information can be found in `BSLVC_overview.txt`.
 
 If you use this database in your research, please cite it as follows.
 
-> Krug, Manfred, & Fabian Vetter. 2026. *The Bamberg Survey of Language Variation and Change*. Zenodo. DOI: 10.5281/zenodo.20157295
+> Krug, Manfred, & Fabian Vetter. 2026. *The Bamberg Survey of Language Variation and Change*. Zenodo. DOI: 10.5281/zenodo.20157294
 
 ### BibTeX
 
@@ -120,8 +120,8 @@ If you use this database in your research, please cite it as follows.
   title     = {{The Bamberg Survey of Language Variation and Change}},
   year      = {2026},
   publisher = {Zenodo},
-  version   = {1.3},
-  doi       = {10.5281/zenodo.20157295}
+  version   = {1.4},
+  doi       = {10.5281/zenodo.20157294}
 }
 ```
 

@@ -1,21 +1,21 @@
 ══════════════════════════════════════════════════════════════════════
 BSLVC  –  DATABASE OVERVIEW
 ══════════════════════════════════════════════════════════════════════
-Generated  : 2026-06-29 14:39:06
+Generated  : 2026-12-08 13:57:30
 Database   : BSLVC_sqlite.db
 
 DATABASE VERSION
 ──────────────────────────────────────────────────────────────────────
-  Version            : 20260629
-  Created            : 2026-06-29 09:24:36
-  Notes              : Database updated with 2 data files
+  Version            : 20261208
+  Created            : 2026-12-08 11:43:19
+  Notes              : Database created with 42 data files. Added data from Austria (collected by Anouschka Foltz). Recreated database from raw xlsx input files. I found some minor errors in the database pipeline (a few ratings did not match the paper questionnaires, cutoff values for max. missing values for imputation were not applied properly). Imputed values have changed slightly.
 
 PARTICIPANTS
 ──────────────────────────────────────────────────────────────────────
-  Total participants : 6,631
-  With lexical data  : 5,960
-  With grammar data  : 1,817
-  Main varieties     : 89
+  Total participants : 6,817
+  With lexical data  : 6,091
+  With grammar data  : 2,003
+  Main varieties     : 93
   Data timespan      : 2008–2026
 
 SURVEY ITEMS
@@ -27,7 +27,7 @@ VARIETY BREAKDOWN
 ──────────────────────────────────────────────────────────────────────
 
   ENL – English as Native Language
-  Total: 1,702   |   Lexical: 1,646   |   Grammar: 256   |   Varieties: 14
+  Total: 1,703   |   Lexical: 1,647   |   Grammar: 257   |   Varieties: 14
   ····································································
   Variety                              Total  Lexical  Grammar
   ····································································
@@ -35,7 +35,7 @@ VARIETY BREAKDOWN
   Wales                                  337      325        1
   England                                258      254       63
   Jersey                                 239      234        1
-  US                                     207      201       55
+  US                                     208      202       56
   Ireland                                128      126       61
   Canada                                  57       57        1
   Australia                               54       49        9
@@ -68,31 +68,32 @@ VARIETY BREAKDOWN
   Uganda                                   1        0        0
 
   EFL – English as Foreign Language
-  Total: 1,496   |   Lexical: 1,431   |   Grammar: 375   |   Varieties: 54
+  Total: 1,623   |   Lexical: 1,553   |   Grammar: 502   |   Varieties: 53
   ····································································
   Variety                              Total  Lexical  Grammar
   ····································································
   Germany                                521      512       98
   Sweden                                 327      309       60
   Slovenia                               295      271       61
+  Austria                                165      159      165
   Denmark                                 76       73        0
   Spain (Balearic Islands)                52       50       51
-  Austria                                 47       46       47
   China                                   24       24        3
-  Italy                                   19       19        3
-  Serbia                                  11       10        2
-  Spain                                   11       10        5
+  Italy                                   20       20        4
+  Serbia                                  14       13        5
+  Spain                                   12       11        6
+  Romania                                 11       11        5
   France                                  10       10        6
-  Romania                                  8        8        2
   Russia                                   8        8        1
   Brazil                                   6        5        3
+  Poland                                   6        5        4
   Bulgaria                                 5        5        0
-  Poland                                   5        4        3
   Ukraine                                  5        5        1
   Morocco                                  4        3        1
   Portugal                                 4        3        0
   Slovakia                                 4        4        2
   Colombia                                 3        2        1
+  Croatia                                  3        3        3
   Dominican Republic                       3        3        3
   North Macedonia                          3        3        0
   Albania                                  2        2        2
@@ -103,7 +104,6 @@ VARIETY BREAKDOWN
   Czech Republic                           2        2        2
   Czechia                                  2        2        0
   Greece                                   2        2        2
-  Hungary                                  2        2        2
   Libya                                    2        2        0
   Netherlands                              2        2        0
   South Korea                              2        2        0
@@ -112,7 +112,6 @@ VARIETY BREAKDOWN
   Argentina                                1        1        1
   Azerbaijan                               1        1        1
   Chile                                    1        1        0
-  Croatia                                  1        1        1
   Estonia                                  1        1        0
   Iran                                     1        1        1
   Israel                                   1        1        1
@@ -157,11 +156,22 @@ VARIETY BREAKDOWN
   UNCLEAR                                143      136       13
 
   Unclassified
-  Total: 2   |   Lexical: 1   |   Grammar: 1   |   Varieties: 1
+  Total: 57   |   Lexical: 6   |   Grammar: 56   |   Varieties: 5
   ····································································
   Variety                              Total  Lexical  Grammar
   ····································································
+  AI-GPT-Generic                          50        0       50
+  Bosnia                                   2        2        2
+  Ukrain                                   2        2        2
   (unknown)                                1        0        0
+  Egypt                                    1        1        1
   Moldova                                  1        1        1
+
+   EFL
+  Total: 3   |   Lexical: 3   |   Grammar: 3   |   Varieties: 1
+  ····································································
+  Variety                              Total  Lexical  Grammar
+  ····································································
+  Hungary                                  3        3        3
 
 ══════════════════════════════════════════════════════════════════════
